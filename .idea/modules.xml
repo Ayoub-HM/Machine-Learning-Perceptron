@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/TP1_Machine-learning.iml" filepath="$PROJECT_DIR$/.idea/TP1_Machine-learning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Perceptron-ML.iml" filepath="$PROJECT_DIR$/.idea/Perceptron-ML.iml" />
     </modules>
   </component>
 </project>
